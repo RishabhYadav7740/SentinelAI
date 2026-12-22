@@ -1,106 +1,130 @@
 # SentinelAI
 
-**Intelligent AI Investigation and Root Cause Analysis System**
+Payment incident investigation using transaction records, system logs, anomaly detection, and document retrieval.
 
-Rishabh Yadav · Final-year B.Tech Data Science
+[Live application](https://sentinelai-rishabh.streamlit.app/) · [Project website](https://sentinelai-rishabh.vercel.app/) · [API reference](docs/API_DOCUMENTATION.md)
 
-SentinelAI is a student AI engineering project that correlates fictional payment failures, system logs, anomaly signals and troubleshooting documents. A three-agent LangGraph workflow collects evidence, ranks plausible error patterns and verifies counts and citations before presenting findings and recommendations.
+## Overview
 
-## Features
+SentinelAI investigates operational issues in payment systems. Given a natural-language question, it retrieves relevant technical documents, computes transaction and log statistics, ranks potential causes, and checks each proposed finding against the collected evidence.
 
-- Seven-page Streamlit application, including an interactive payment dashboard.
-- Semantic RAG using the official Sentence Transformers all-MiniLM-L6-v2 model, ONNX CPU inference and a persistent FAISS index.
-- Isolation Forest with chronological training and evaluation.
-- Evidence, Investigation and Verification agents using LangGraph.
-- Configurable Gemini REST integration with validated Pydantic outputs, timeout and bounded retries.
-- Session-specific uploads, investigation history, NetworkX evidence relationships and PDF reports.
+The application includes a payment dashboard, investigation history, document uploads, evidence graphs, and downloadable PDF reports. All demonstration data is synthetic.
+
+![SentinelAI payment dashboard](docs/screenshots/dashboard.jpg)
+
+## Example investigation
+
+> Why did payment failures increase on December 15?
+
+The system examines 360 transactions for that date, identifies 48 failures, and finds 35 timeout-related failed transactions corroborated by 35 matching error logs. It reports a gateway timeout as the likely cause, includes the corresponding source document, and recommends checking gateway health and retry configuration.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-  UI[Streamlit] --> API[FastAPI locally]
-  UI --> S[Shared services on cloud]
-  API --> S
-  S --> E[Evidence Agent]
-  E --> I[Investigation Agent]
-  I --> V[Verification Agent]
-  V --> R[Result and PDF]
-  E --> F[FAISS and MiniLM]
-  E --> DB[SQLite and historical incidents]
-  E --> ML[Isolation Forest]
-  V --> G[Gemini optional]
+    UI[Streamlit] --> API[FastAPI]
+    UI --> S[Shared services]
+    API --> S
+    S --> E[Evidence collection]
+    E --> I[Candidate investigation]
+    I --> V[Evidence verification]
+    V --> R[Report and evidence graph]
+    E --> DB[(SQLite)]
+    E --> ML[Isolation Forest]
+    E --> F[MiniLM and FAISS]
+    V --> G[Gemini]
 ```
 
-RAG pipeline: PDF/TXT/CSV → extraction → 650-character chunks with 100-character overlap → MiniLM (maximum 256 tokens) → normalized 384-dimensional vectors → FAISS cosine similarity → four relevant chunks → sources.
+- **Evidence collection:** Reads transaction and log statistics, retrieves relevant historical incidents and document passages, and identifies anomaly signals.
+- **Investigation:** Ranks candidate error patterns based on the observed records.
+- **Verification:** Checks counts and source references, assigns qualitative evidence levels, and optionally uses Gemini to summarize verified findings.
 
-The official ONNX model export was selected after Windows Application Control blocked PyTorch's native libraries. Gemini uses HTTPS REST via HTTPX because the gRPC native module was also blocked. LangChain text splitters and LangGraph remain part of the implementation.
+The retrieval pipeline uses PyMuPDF, LangChain text splitters, MiniLM embeddings through ONNX Runtime, and FAISS. The local API uses FastAPI. SQLite stores project data and investigation records. See [architecture details](docs/ARCHITECTURE.md).
 
-## Dataset
+## Evaluation
 
-The fixed-seed fictional data contains 10,000 transactions, 3,488 system logs, 24 historical incidents, six technical guides and 26 evaluation questions. Evaluation ground truth is kept outside the knowledge base. See [dataset notes](data/DATASET.md).
+The Isolation Forest evaluation uses a chronological holdout of 5,500 transactions. Investigation tests use 26 scripted synthetic scenarios.
 
-## Measured results
-
-The held-out chronological Isolation Forest test contains 5,500 synthetic transactions.
-
-| Metric | Result |
+| Measurement | Result |
 | --- | ---: |
-| Precision | 30.3% |
-| Recall | 94.2% |
-| F1-score | 45.8% |
+| Anomaly precision | 30.3% |
+| Anomaly recall | 94.2% |
+| Anomaly F1-score | 45.8% |
 | Average precision (PR-AUC) | 69.3% |
-| Retrieval Recall@4 | 100% (24/24 relevant cases) |
-| Root cause agreement | 100% (26/26 synthetic cases) |
-| Citation validity | 100% (24 checked) |
-| Insufficient evidence handling | 100% (2/2 cases) |
-| Mean evidence-only investigation time | 0.19 seconds |
+| Document retrieval Recall@4 | 24/24 |
+| Root cause agreement | 26/26 |
+| Citation validity | 24/24 |
+| Insufficient-evidence rejection | 2/2 |
 | Automated tests | 15 passed |
 
-These are controlled synthetic results, including repeated phrasings for the same incident dates. They indicate successful implementation in the demonstration and do not measure real-world accuracy. Live Gemini tests and comparisons require credentials. The high anomaly recall comes with significant false positives.
+The high anomaly recall is accompanied by substantial false positives. The investigation scenarios cover repeated phrasings of known synthetic incidents, so their results cannot be generalized to real payment systems. The evidence-only results and model metrics are available in [data/evaluation](data/evaluation/) and [models/metrics.json](models/metrics.json).
 
-## Screenshots
+## Local development
 
-![Payment dashboard](docs/screenshots/dashboard.jpg)
+Requirements: Python 3.11 and [uv](https://docs.astral.sh/uv/).
 
-![Actual December 15 investigation](docs/screenshots/investigation.jpg)
+On Windows, clone the repository and run the following from its root:
 
-## Running on Windows
+```bat
+SETUP_PROJECT.bat
+START_PROJECT.bat
+```
 
-Install Python 3.11 and uv. From this folder, run SETUP_PROJECT.bat to create the virtual environment, install dependencies, generate data, train the model, initialize the database and build the index. Run START_PROJECT.bat to start both services; STOP_PROJECT.bat stops only the recorded application processes.
+The setup creates the virtual environment, installs dependencies, initializes the database, and builds the model and retrieval index. The first run downloads the MiniLM embedding model.
 
-Frontend: http://127.0.0.1:8501  
-Backend: http://127.0.0.1:8000  
-Swagger: http://127.0.0.1:8000/docs
+| Local service | URL |
+| --- | --- |
+| Streamlit | http://127.0.0.1:8501 |
+| FastAPI | http://127.0.0.1:8000 |
+| Swagger | http://127.0.0.1:8000/docs |
 
-Copy .env.example to .env if needed and configure GEMINI_API_KEY and GEMINI_MODEL. The stable model default is gemini-3.5-flash-lite. Keep the file private. Without a key, the app runs its evidence-only demonstration.
+Stop both local services with `STOP_PROJECT.bat`.
 
-Example: Why did payment failures increase on December 15?
+### Gemini configuration
 
-## Project layout
+Copy `.env.example` to `.env` and configure:
 
-- ai/ — semantic retrieval, Gemini, investigation tools and workflow, evidence graph
-- ml/ — model training and inference
-- backend/ — shared services, SQLite and HTTP API
-- frontend/ — Streamlit app and local API client
-- scripts/ — dataset generation, index construction, evaluation and Windows launch
-- data/ — reproducible synthetic inputs and evaluation results
-- models/ — measured model metrics (joblib artifact is regenerated)
-- tests/ — automated component, API, workflow and Streamlit tests
-- notebooks/ — EDA and model training
-- docs/ — [architecture](docs/ARCHITECTURE.md), [explanation](docs/PROJECT_EXPLANATION.md), [interview guide](docs/INTERVIEW_GUIDE.md), [API](docs/API_DOCUMENTATION.md), [deployment](docs/DEPLOYMENT.md)
-- deployment/vercel/ — static portfolio landing page
+```dotenv
+GEMINI_API_KEY=your_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
+```
 
-## Limitations
+Keep credentials outside version control. The evidence workflow remains available without Gemini. See [deployment configuration](docs/DEPLOYMENT.md) for cloud secrets.
 
-The data is synthetic and the investigation prioritizes explicit known operational error codes. Evidence levels reflect corroboration and do not establish causality. Gemini live testing and cross-approach LLM comparison remain pending. The Streamlit evidence-only application and Vercel landing page have been verified. Private session data is excluded from Git.
+### Reproduce the evaluation
 
-## Repository and deployment
+With the project environment installed and the artifacts initialized:
 
-[Verified GitHub repository](https://github.com/RishabhYadav7740/SentinelAI). [Live Streamlit application](https://sentinelai-rishabh.streamlit.app/). Verified online using the December 15 investigation. [Verified Vercel landing page](https://sentinelai-rishabh.vercel.app/).
+```bat
+.venv\Scripts\python.exe -m ml.train
+.venv\Scripts\python.exe -m scripts.build_index
+.venv\Scripts\python.exe -m scripts.evaluate
+.venv\Scripts\python.exe -m pytest
+```
 
-License: MIT.
+## Repository layout
 
+| Path | Contents |
+| --- | --- |
+| `ai/` | Retrieval, evidence tools, LangGraph workflow, Gemini and graph visualization |
+| `backend/` | FastAPI, SQLite and shared application services |
+| `frontend/` | Streamlit interface and local API client |
+| `ml/` | Feature engineering, training and inference |
+| `data/` | Synthetic dataset, technical guides and evaluation scenarios |
+| `notebooks/` | Exploratory analysis and model training |
+| `scripts/` | Reproducible setup, indexing, evaluation and launch |
+| `tests/` | Component, API, workflow and application tests |
+| `deployment/vercel/` | Static project website |
 
+## Deployment
 
+- Streamlit Community Cloud hosts the interactive application.
+- Vercel hosts the static project website and links to the app.
+- GitHub is the source for both deployments.
+
+The deployed application uses the same shared investigation services as the local API. Cloud storage may reset, and the free demonstration has resource and API quota limits. Gemini live integration has not been independently evaluated.
+
+## License
+
+[MIT](LICENSE) · Rishabh Yadav
 

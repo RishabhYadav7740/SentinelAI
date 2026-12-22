@@ -1,12 +1,41 @@
 # Deployment
 
-Once local tests pass and secrets are excluded, create the public GitHub repository SentinelAI under RishabhYadav7740 and push main.
+SentinelAI uses GitHub as the source for its public deployments.
 
-Streamlit Community Cloud: choose frontend/app.py and Python 3.11. Configure GEMINI_API_KEY and GEMINI_MODEL using hosting secrets. For a read-only public demo set SENTINEL_READ_ONLY=1 and leave Gemini credentials unset. Storage may reset. Test session isolation and memory use before public release.
+| Service | URL |
+| --- | --- |
+| Streamlit application | https://sentinelai-rishabh.streamlit.app/ |
+| Vercel project website | https://sentinelai-rishabh.vercel.app/ |
 
-Vercel: import repository, choose deployment/vercel as root and Other as framework preset. Skip build command. After the Streamlit URL is verified, add it to the landing page. Verify hosted URLs before adding them to the README.
+## Streamlit Community Cloud
 
-GitHub source repository is publicly available at https://github.com/RishabhYadav7740/SentinelAI. Verified live links: Streamlit https://sentinelai-rishabh.streamlit.app/ and Vercel https://sentinelai-rishabh.vercel.app/. Vercel is connected to the GitHub main branch with deployment/vercel as the root directory. The public application runs in evidence-only mode.
+- Repository: `RishabhYadav7740/SentinelAI`
+- Branch: `main`
+- Entry point: `frontend/app.py`
+- Python: 3.11
 
+The app initializes its database, anomaly model and document index on startup when needed. Cloud storage may reset and session-specific data is not permanent.
 
+Configure Gemini through the app's Secrets settings:
+
+```toml
+GEMINI_API_KEY = "your_api_key"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+SENTINEL_READ_ONLY = ""
+```
+
+The evidence-only public demo uses `SENTINEL_READ_ONLY = "1"`. Live Gemini testing has not been independently evaluated. Never commit credentials to Git.
+
+## Vercel
+
+- Repository: `RishabhYadav7740/SentinelAI`
+- Branch: `main`
+- Root directory: `deployment/vercel`
+- Framework preset: Other
+- Build command: none
+- Output directory: `.`
+
+This static landing page links to Streamlit and GitHub. No Gemini key or backend service is required in Vercel.
+
+Pushing changes to the connected branch updates the deployments. Reboot the Streamlit application if a secrets change requires it.
 

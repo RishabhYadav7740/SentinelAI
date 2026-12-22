@@ -1,2 +1,88 @@
-body{margin:0;background:#0b1624;color:#e8f2f4;font:17px/1.65 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:30px clamp(22px,6vw,85px)}nav{font-size:24px;font-weight:700;color:#54dacb}section{padding:60px 0;border-bottom:1px solid #26384a}h1{font-size:clamp(42px,7vw,76px);line-height:1.05;max-width:850px;letter-spacing:-.045em}h2{font-size:32px}p{max-width:720px;color:#a5bccc}.tag{color:#54dacb;font-size:13px;letter-spacing:.15em}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}article{padding:24px;border:1px solid #26384a;background:#142337;border-radius:8px}a{color:#54dacb}.pending{font-size:14px}
-img{max-width:100%;border:1px solid #34435a;border-radius:12px;margin:12px 0 30px;display:block}.button{display:inline-block;padding:13px 22px;background:#54dacb;border-radius:8px;color:#0a1926;text-decoration:none;font-weight:700}footer{padding:32px 0}
+body {
+    margin: 0;
+    background: #0b1624;
+    color: #e8f2f4;
+    font: 17px/1.65 system-ui, sans-serif;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px clamp(22px, 6vw, 85px);
+}
+
+nav {
+    font-size: 24px;
+    font-weight: 700;
+    color: #54dacb;
+}
+
+section {
+    padding: 60px 0;
+    border-bottom: 1px solid #26384a;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.05;
+    max-width: 850px;
+    letter-spacing: -0.045em;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+p {
+    max-width: 720px;
+    color: #a5bccc;
+}
+
+.tag {
+    color: #54dacb;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+article {
+    padding: 24px;
+    border: 1px solid #26384a;
+    background: #142337;
+    border-radius: 8px;
+}
+
+a {
+    color: #54dacb;
+}
+
+.pending {
+    font-size: 14px;
+}
+
+img {
+    max-width: 100%;
+    border: 1px solid #34435a;
+    border-radius: 12px;
+    margin: 12px 0 30px;
+    display: block;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #54dacb;
+    border-radius: 8px;
+    color: #0a1926;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+footer {
+    padding: 32px 0;
+}

@@ -9,3 +9,9 @@ models/*.joblib
 .streamlit/secrets.toml
 *.pyc
 
+
+# Local study and development notes
+/PROJECT_STATUS.md
+/docs/INTERVIEW_GUIDE.md
+/docs/RESUME_BULLETS.md
+/docs/PROJECT_EXPLANATION.md
