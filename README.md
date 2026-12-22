@@ -95,5 +95,10 @@ Example: Why did payment failures increase on December 15?
 
 The data is synthetic and the investigation prioritizes explicit known operational error codes. Evidence levels reflect corroboration and do not establish causality. Gemini live testing, cross-approach LLM comparison and public hosting verification remain pending. Private session data is excluded from Git.
 
+## Repository and deployment
+
+[Verified GitHub repository](https://github.com/RishabhYadav7740/SentinelAI). Streamlit and Vercel deployment URLs are pending cloud account configuration.
+
 License: MIT.
+
 
