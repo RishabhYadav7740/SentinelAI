@@ -93,13 +93,14 @@ Example: Why did payment failures increase on December 15?
 
 ## Limitations
 
-The data is synthetic and the investigation prioritizes explicit known operational error codes. Evidence levels reflect corroboration and do not establish causality. Gemini live testing, cross-approach LLM comparison and public hosting verification remain pending. Private session data is excluded from Git.
+The data is synthetic and the investigation prioritizes explicit known operational error codes. Evidence levels reflect corroboration and do not establish causality. Gemini live testing and cross-approach LLM comparison remain pending. The Streamlit evidence-only application and Vercel landing page have been verified. Private session data is excluded from Git.
 
 ## Repository and deployment
 
-[Verified GitHub repository](https://github.com/RishabhYadav7740/SentinelAI). [Live Streamlit application](https://sentinelai-rishabh.streamlit.app/). Verified online using the December 15 investigation. Vercel landing page deployment is pending.
+[Verified GitHub repository](https://github.com/RishabhYadav7740/SentinelAI). [Live Streamlit application](https://sentinelai-rishabh.streamlit.app/). Verified online using the December 15 investigation. [Verified Vercel landing page](https://sentinelai-rishabh.vercel.app/).
 
 License: MIT.
+
 
 
 

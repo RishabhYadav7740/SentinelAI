@@ -6,6 +6,7 @@ Streamlit Community Cloud: choose frontend/app.py and Python 3.11. Configure GEM
 
 Vercel: import repository, choose deployment/vercel as root and Other as framework preset. Skip build command. After the Streamlit URL is verified, add it to the landing page. Verify hosted URLs before adding them to the README.
 
-GitHub source repository is publicly available at https://github.com/RishabhYadav7740/SentinelAI. Streamlit sign-in and Vercel Git import remain pending. Do not add a live link until verified.
+GitHub source repository is publicly available at https://github.com/RishabhYadav7740/SentinelAI. Verified live links: Streamlit https://sentinelai-rishabh.streamlit.app/ and Vercel https://sentinelai-rishabh.vercel.app/. Vercel is connected to the GitHub main branch with deployment/vercel as the root directory. The public application runs in evidence-only mode.
+
 
 
