@@ -1,0 +1,156 @@
+[
+  {
+    "question": "Why did failures increase on December 5?",
+    "date": "2025-12-05",
+    "expected_code": "GATEWAY_TIMEOUT",
+    "expected_document": "gateway_timeout.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 5?",
+    "date": "2025-12-05",
+    "expected_code": "GATEWAY_TIMEOUT",
+    "expected_document": "gateway_timeout.txt"
+  },
+  {
+    "question": "What caused payment problems on December 5?",
+    "date": "2025-12-05",
+    "expected_code": "GATEWAY_TIMEOUT",
+    "expected_document": "gateway_timeout.txt"
+  },
+  {
+    "question": "Why did failures increase on December 9?",
+    "date": "2025-12-09",
+    "expected_code": "DB_CONNECTION",
+    "expected_document": "db_connection.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 9?",
+    "date": "2025-12-09",
+    "expected_code": "DB_CONNECTION",
+    "expected_document": "db_connection.txt"
+  },
+  {
+    "question": "What caused payment problems on December 9?",
+    "date": "2025-12-09",
+    "expected_code": "DB_CONNECTION",
+    "expected_document": "db_connection.txt"
+  },
+  {
+    "question": "Why did failures increase on December 15?",
+    "date": "2025-12-15",
+    "expected_code": "GATEWAY_TIMEOUT",
+    "expected_document": "gateway_timeout.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 15?",
+    "date": "2025-12-15",
+    "expected_code": "GATEWAY_TIMEOUT",
+    "expected_document": "gateway_timeout.txt"
+  },
+  {
+    "question": "What caused payment problems on December 15?",
+    "date": "2025-12-15",
+    "expected_code": "GATEWAY_TIMEOUT",
+    "expected_document": "gateway_timeout.txt"
+  },
+  {
+    "question": "Why did failures increase on December 17?",
+    "date": "2025-12-17",
+    "expected_code": "SERVER_OVERLOAD",
+    "expected_document": "server_overload.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 17?",
+    "date": "2025-12-17",
+    "expected_code": "SERVER_OVERLOAD",
+    "expected_document": "server_overload.txt"
+  },
+  {
+    "question": "What caused payment problems on December 17?",
+    "date": "2025-12-17",
+    "expected_code": "SERVER_OVERLOAD",
+    "expected_document": "server_overload.txt"
+  },
+  {
+    "question": "Why did failures increase on December 19?",
+    "date": "2025-12-19",
+    "expected_code": "CONFIG_INVALID",
+    "expected_document": "config_invalid.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 19?",
+    "date": "2025-12-19",
+    "expected_code": "CONFIG_INVALID",
+    "expected_document": "config_invalid.txt"
+  },
+  {
+    "question": "What caused payment problems on December 19?",
+    "date": "2025-12-19",
+    "expected_code": "CONFIG_INVALID",
+    "expected_document": "config_invalid.txt"
+  },
+  {
+    "question": "Why did failures increase on December 21?",
+    "date": "2025-12-21",
+    "expected_code": "EXTERNAL_API",
+    "expected_document": "external_api.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 21?",
+    "date": "2025-12-21",
+    "expected_code": "EXTERNAL_API",
+    "expected_document": "external_api.txt"
+  },
+  {
+    "question": "What caused payment problems on December 21?",
+    "date": "2025-12-21",
+    "expected_code": "EXTERNAL_API",
+    "expected_document": "external_api.txt"
+  },
+  {
+    "question": "Why did failures increase on December 23?",
+    "date": "2025-12-23",
+    "expected_code": "NETWORK_ERROR",
+    "expected_document": "network_error.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 23?",
+    "date": "2025-12-23",
+    "expected_code": "NETWORK_ERROR",
+    "expected_document": "network_error.txt"
+  },
+  {
+    "question": "What caused payment problems on December 23?",
+    "date": "2025-12-23",
+    "expected_code": "NETWORK_ERROR",
+    "expected_document": "network_error.txt"
+  },
+  {
+    "question": "Why did failures increase on December 25?",
+    "date": "2025-12-25",
+    "expected_code": "DB_CONNECTION",
+    "expected_document": "db_connection.txt"
+  },
+  {
+    "question": "Investigate latency and failure errors on December 25?",
+    "date": "2025-12-25",
+    "expected_code": "DB_CONNECTION",
+    "expected_document": "db_connection.txt"
+  },
+  {
+    "question": "What caused payment problems on December 25?",
+    "date": "2025-12-25",
+    "expected_code": "DB_CONNECTION",
+    "expected_document": "db_connection.txt"
+  },
+  {
+    "question": "What caused failures on December 2?",
+    "date": "2025-12-02",
+    "expected_code": null
+  },
+  {
+    "question": "What happened on January 1?",
+    "date": "2026-01-01",
+    "expected_code": null
+  }
+]

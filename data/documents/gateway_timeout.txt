@@ -1,0 +1,2 @@
+SentinelAI synthetic troubleshooting guide: Gateway timeout.
+Error code GATEWAY_TIMEOUT indicates a possible gateway timeout. Correlate error logs, failure spikes and latency before attributing cause. Service payments; affected gateway may be gateway-a. Check gateway health, increase backoff, and route to a healthy gateway. Escalate if evidence is incomplete.

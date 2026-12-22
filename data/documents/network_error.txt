@@ -1,0 +1,2 @@
+SentinelAI synthetic troubleshooting guide: Network connectivity issue.
+Error code NETWORK_ERROR indicates a possible network connectivity issue. Correlate error logs, failure spikes and latency before attributing cause. Service network; affected gateway may be gateway-c. Check DNS, routing, and packet loss. Escalate if evidence is incomplete.

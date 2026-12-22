@@ -1,0 +1,11 @@
+.env
+.venv/
+cache/
+storage/
+logs/
+__pycache__/
+.pytest_cache/
+models/*.joblib
+.streamlit/secrets.toml
+*.pyc
+

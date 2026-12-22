@@ -1,0 +1,218 @@
+[
+  {
+    "incident_id": "H000",
+    "incident_date": "2025-11-01",
+    "description": "Fictional prior gateway timeout",
+    "affected_service": "payments",
+    "root_cause": "Gateway timeout",
+    "supporting_evidence": "GATEWAY_TIMEOUT",
+    "resolution": "Check gateway health, increase backoff, and route to a healthy gateway."
+  },
+  {
+    "incident_id": "H001",
+    "incident_date": "2025-11-02",
+    "description": "Fictional prior database connection failure",
+    "affected_service": "database",
+    "root_cause": "Database connection failure",
+    "supporting_evidence": "DB_CONNECTION",
+    "resolution": "Inspect connection pool and restore database connectivity."
+  },
+  {
+    "incident_id": "H002",
+    "incident_date": "2025-11-03",
+    "description": "Fictional prior server overload",
+    "affected_service": "payments",
+    "root_cause": "Server overload",
+    "supporting_evidence": "SERVER_OVERLOAD",
+    "resolution": "Inspect CPU saturation and scale capacity after verifying load."
+  },
+  {
+    "incident_id": "H003",
+    "incident_date": "2025-11-04",
+    "description": "Fictional prior incorrect payment configuration",
+    "affected_service": "configuration",
+    "root_cause": "Incorrect payment configuration",
+    "supporting_evidence": "CONFIG_INVALID",
+    "resolution": "Review recent configuration changes and validate credentials."
+  },
+  {
+    "incident_id": "H004",
+    "incident_date": "2025-11-05",
+    "description": "Fictional prior external api failure",
+    "affected_service": "external-api",
+    "root_cause": "External API failure",
+    "supporting_evidence": "EXTERNAL_API",
+    "resolution": "Check supplier status and activate circuit breaker."
+  },
+  {
+    "incident_id": "H005",
+    "incident_date": "2025-11-06",
+    "description": "Fictional prior network connectivity issue",
+    "affected_service": "network",
+    "root_cause": "Network connectivity issue",
+    "supporting_evidence": "NETWORK_ERROR",
+    "resolution": "Check DNS, routing, and packet loss."
+  },
+  {
+    "incident_id": "H006",
+    "incident_date": "2025-11-07",
+    "description": "Fictional prior gateway timeout",
+    "affected_service": "payments",
+    "root_cause": "Gateway timeout",
+    "supporting_evidence": "GATEWAY_TIMEOUT",
+    "resolution": "Check gateway health, increase backoff, and route to a healthy gateway."
+  },
+  {
+    "incident_id": "H007",
+    "incident_date": "2025-11-08",
+    "description": "Fictional prior database connection failure",
+    "affected_service": "database",
+    "root_cause": "Database connection failure",
+    "supporting_evidence": "DB_CONNECTION",
+    "resolution": "Inspect connection pool and restore database connectivity."
+  },
+  {
+    "incident_id": "H008",
+    "incident_date": "2025-11-09",
+    "description": "Fictional prior server overload",
+    "affected_service": "payments",
+    "root_cause": "Server overload",
+    "supporting_evidence": "SERVER_OVERLOAD",
+    "resolution": "Inspect CPU saturation and scale capacity after verifying load."
+  },
+  {
+    "incident_id": "H009",
+    "incident_date": "2025-11-10",
+    "description": "Fictional prior incorrect payment configuration",
+    "affected_service": "configuration",
+    "root_cause": "Incorrect payment configuration",
+    "supporting_evidence": "CONFIG_INVALID",
+    "resolution": "Review recent configuration changes and validate credentials."
+  },
+  {
+    "incident_id": "H010",
+    "incident_date": "2025-11-11",
+    "description": "Fictional prior external api failure",
+    "affected_service": "external-api",
+    "root_cause": "External API failure",
+    "supporting_evidence": "EXTERNAL_API",
+    "resolution": "Check supplier status and activate circuit breaker."
+  },
+  {
+    "incident_id": "H011",
+    "incident_date": "2025-11-12",
+    "description": "Fictional prior network connectivity issue",
+    "affected_service": "network",
+    "root_cause": "Network connectivity issue",
+    "supporting_evidence": "NETWORK_ERROR",
+    "resolution": "Check DNS, routing, and packet loss."
+  },
+  {
+    "incident_id": "H012",
+    "incident_date": "2025-11-13",
+    "description": "Fictional prior gateway timeout",
+    "affected_service": "payments",
+    "root_cause": "Gateway timeout",
+    "supporting_evidence": "GATEWAY_TIMEOUT",
+    "resolution": "Check gateway health, increase backoff, and route to a healthy gateway."
+  },
+  {
+    "incident_id": "H013",
+    "incident_date": "2025-11-14",
+    "description": "Fictional prior database connection failure",
+    "affected_service": "database",
+    "root_cause": "Database connection failure",
+    "supporting_evidence": "DB_CONNECTION",
+    "resolution": "Inspect connection pool and restore database connectivity."
+  },
+  {
+    "incident_id": "H014",
+    "incident_date": "2025-11-15",
+    "description": "Fictional prior server overload",
+    "affected_service": "payments",
+    "root_cause": "Server overload",
+    "supporting_evidence": "SERVER_OVERLOAD",
+    "resolution": "Inspect CPU saturation and scale capacity after verifying load."
+  },
+  {
+    "incident_id": "H015",
+    "incident_date": "2025-11-16",
+    "description": "Fictional prior incorrect payment configuration",
+    "affected_service": "configuration",
+    "root_cause": "Incorrect payment configuration",
+    "supporting_evidence": "CONFIG_INVALID",
+    "resolution": "Review recent configuration changes and validate credentials."
+  },
+  {
+    "incident_id": "H016",
+    "incident_date": "2025-11-17",
+    "description": "Fictional prior external api failure",
+    "affected_service": "external-api",
+    "root_cause": "External API failure",
+    "supporting_evidence": "EXTERNAL_API",
+    "resolution": "Check supplier status and activate circuit breaker."
+  },
+  {
+    "incident_id": "H017",
+    "incident_date": "2025-11-18",
+    "description": "Fictional prior network connectivity issue",
+    "affected_service": "network",
+    "root_cause": "Network connectivity issue",
+    "supporting_evidence": "NETWORK_ERROR",
+    "resolution": "Check DNS, routing, and packet loss."
+  },
+  {
+    "incident_id": "H018",
+    "incident_date": "2025-11-19",
+    "description": "Fictional prior gateway timeout",
+    "affected_service": "payments",
+    "root_cause": "Gateway timeout",
+    "supporting_evidence": "GATEWAY_TIMEOUT",
+    "resolution": "Check gateway health, increase backoff, and route to a healthy gateway."
+  },
+  {
+    "incident_id": "H019",
+    "incident_date": "2025-11-20",
+    "description": "Fictional prior database connection failure",
+    "affected_service": "database",
+    "root_cause": "Database connection failure",
+    "supporting_evidence": "DB_CONNECTION",
+    "resolution": "Inspect connection pool and restore database connectivity."
+  },
+  {
+    "incident_id": "H020",
+    "incident_date": "2025-11-21",
+    "description": "Fictional prior server overload",
+    "affected_service": "payments",
+    "root_cause": "Server overload",
+    "supporting_evidence": "SERVER_OVERLOAD",
+    "resolution": "Inspect CPU saturation and scale capacity after verifying load."
+  },
+  {
+    "incident_id": "H021",
+    "incident_date": "2025-11-22",
+    "description": "Fictional prior incorrect payment configuration",
+    "affected_service": "configuration",
+    "root_cause": "Incorrect payment configuration",
+    "supporting_evidence": "CONFIG_INVALID",
+    "resolution": "Review recent configuration changes and validate credentials."
+  },
+  {
+    "incident_id": "H022",
+    "incident_date": "2025-11-23",
+    "description": "Fictional prior external api failure",
+    "affected_service": "external-api",
+    "root_cause": "External API failure",
+    "supporting_evidence": "EXTERNAL_API",
+    "resolution": "Check supplier status and activate circuit breaker."
+  },
+  {
+    "incident_id": "H023",
+    "incident_date": "2025-11-24",
+    "description": "Fictional prior network connectivity issue",
+    "affected_service": "network",
+    "root_cause": "Network connectivity issue",
+    "supporting_evidence": "NETWORK_ERROR",
+    "resolution": "Check DNS, routing, and packet loss."
+  }
+]

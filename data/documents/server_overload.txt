@@ -1,0 +1,2 @@
+SentinelAI synthetic troubleshooting guide: Server overload.
+Error code SERVER_OVERLOAD indicates a possible server overload. Correlate error logs, failure spikes and latency before attributing cause. Service payments; affected gateway may be gateway-a. Inspect CPU saturation and scale capacity after verifying load. Escalate if evidence is incomplete.

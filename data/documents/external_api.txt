@@ -1,0 +1,2 @@
+SentinelAI synthetic troubleshooting guide: External API failure.
+Error code EXTERNAL_API indicates a possible external api failure. Correlate error logs, failure spikes and latency before attributing cause. Service external-api; affected gateway may be gateway-b. Check supplier status and activate circuit breaker. Escalate if evidence is incomplete.

@@ -1,0 +1,2 @@
+SentinelAI synthetic troubleshooting guide: Incorrect payment configuration.
+Error code CONFIG_INVALID indicates a possible incorrect payment configuration. Correlate error logs, failure spikes and latency before attributing cause. Service configuration; affected gateway may be gateway-c. Review recent configuration changes and validate credentials. Escalate if evidence is incomplete.

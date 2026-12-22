@@ -1,0 +1,169 @@
+{
+  "mode": "Evidence-only synthetic evaluation",
+  "cases": 26,
+  "root_cause_accuracy": 1.0,
+  "retrieval_recall_at_4": 1.0,
+  "citation_correctness": 1.0,
+  "citations_checked": 24,
+  "insufficient_evidence_accuracy": 1.0,
+  "average_seconds": 0.19426032307987603,
+  "live_gemini": "Not evaluated",
+  "case_results": [
+    {
+      "question": "Why did failures increase on December 5?",
+      "expected": "GATEWAY_TIMEOUT",
+      "predicted": "GATEWAY_TIMEOUT",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 5?",
+      "expected": "GATEWAY_TIMEOUT",
+      "predicted": "GATEWAY_TIMEOUT",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 5?",
+      "expected": "GATEWAY_TIMEOUT",
+      "predicted": "GATEWAY_TIMEOUT",
+      "retrieved": true
+    },
+    {
+      "question": "Why did failures increase on December 9?",
+      "expected": "DB_CONNECTION",
+      "predicted": "DB_CONNECTION",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 9?",
+      "expected": "DB_CONNECTION",
+      "predicted": "DB_CONNECTION",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 9?",
+      "expected": "DB_CONNECTION",
+      "predicted": "DB_CONNECTION",
+      "retrieved": true
+    },
+    {
+      "question": "Why did failures increase on December 15?",
+      "expected": "GATEWAY_TIMEOUT",
+      "predicted": "GATEWAY_TIMEOUT",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 15?",
+      "expected": "GATEWAY_TIMEOUT",
+      "predicted": "GATEWAY_TIMEOUT",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 15?",
+      "expected": "GATEWAY_TIMEOUT",
+      "predicted": "GATEWAY_TIMEOUT",
+      "retrieved": true
+    },
+    {
+      "question": "Why did failures increase on December 17?",
+      "expected": "SERVER_OVERLOAD",
+      "predicted": "SERVER_OVERLOAD",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 17?",
+      "expected": "SERVER_OVERLOAD",
+      "predicted": "SERVER_OVERLOAD",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 17?",
+      "expected": "SERVER_OVERLOAD",
+      "predicted": "SERVER_OVERLOAD",
+      "retrieved": true
+    },
+    {
+      "question": "Why did failures increase on December 19?",
+      "expected": "CONFIG_INVALID",
+      "predicted": "CONFIG_INVALID",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 19?",
+      "expected": "CONFIG_INVALID",
+      "predicted": "CONFIG_INVALID",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 19?",
+      "expected": "CONFIG_INVALID",
+      "predicted": "CONFIG_INVALID",
+      "retrieved": true
+    },
+    {
+      "question": "Why did failures increase on December 21?",
+      "expected": "EXTERNAL_API",
+      "predicted": "EXTERNAL_API",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 21?",
+      "expected": "EXTERNAL_API",
+      "predicted": "EXTERNAL_API",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 21?",
+      "expected": "EXTERNAL_API",
+      "predicted": "EXTERNAL_API",
+      "retrieved": true
+    },
+    {
+      "question": "Why did failures increase on December 23?",
+      "expected": "NETWORK_ERROR",
+      "predicted": "NETWORK_ERROR",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 23?",
+      "expected": "NETWORK_ERROR",
+      "predicted": "NETWORK_ERROR",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 23?",
+      "expected": "NETWORK_ERROR",
+      "predicted": "NETWORK_ERROR",
+      "retrieved": true
+    },
+    {
+      "question": "Why did failures increase on December 25?",
+      "expected": "DB_CONNECTION",
+      "predicted": "DB_CONNECTION",
+      "retrieved": true
+    },
+    {
+      "question": "Investigate latency and failure errors on December 25?",
+      "expected": "DB_CONNECTION",
+      "predicted": "DB_CONNECTION",
+      "retrieved": true
+    },
+    {
+      "question": "What caused payment problems on December 25?",
+      "expected": "DB_CONNECTION",
+      "predicted": "DB_CONNECTION",
+      "retrieved": true
+    },
+    {
+      "question": "What caused failures on December 2?",
+      "expected": null,
+      "predicted": null,
+      "retrieved": null
+    },
+    {
+      "question": "What happened on January 1?",
+      "expected": null,
+      "predicted": null,
+      "retrieved": null
+    }
+  ]
+}

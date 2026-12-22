@@ -1,0 +1,2 @@
+SentinelAI synthetic troubleshooting guide: Database connection failure.
+Error code DB_CONNECTION indicates a possible database connection failure. Correlate error logs, failure spikes and latency before attributing cause. Service database; affected gateway may be gateway-b. Inspect connection pool and restore database connectivity. Escalate if evidence is incomplete.
