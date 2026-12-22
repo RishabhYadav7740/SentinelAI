@@ -97,8 +97,9 @@ The data is synthetic and the investigation prioritizes explicit known operation
 
 ## Repository and deployment
 
-[Verified GitHub repository](https://github.com/RishabhYadav7740/SentinelAI). Streamlit and Vercel deployment URLs are pending cloud account configuration.
+[Verified GitHub repository](https://github.com/RishabhYadav7740/SentinelAI). [Live Streamlit application](https://sentinelai-rishabh.streamlit.app/). Verified online using the December 15 investigation. Vercel landing page deployment is pending.
 
 License: MIT.
+
 
 
